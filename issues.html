@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Issues</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<h2>GitHub Issues Tracker</h2>
+
+<div>
+
+<input id="searchInput" placeholder="Search issues">
+
+<button onclick="searchIssues()">Search</button>
+
+</div>
+
+</nav>
+
+
+<div class="tabs">
+
+<button onclick="loadIssues()" id="allTab">All</button>
+<button onclick="filterIssues('open')" id="openTab">Open</button>
+<button onclick="filterIssues('closed')" id="closedTab">Closed</button>
+
+</div>
+
+
+<div id="loader" class="loader"></div>
+
+<div id="issuesContainer" class="issues-grid"></div>
+
+
+<div id="modal" class="modal">
+
+<div class="modal-content">
+
+<h3 id="modalTitle"></h3>
+
+<p id="modalDesc"></p>
+
+<p><b>Author:</b> <span id="modalAuthor"></span></p>
+
+<button onclick="closeModal()">Close</button>
+
+</div>
+
+</div>
+
+
+<script src="js/issues.js"></script>
+
+</body>
+</html>
